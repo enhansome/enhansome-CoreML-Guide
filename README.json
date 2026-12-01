@@ -19,7 +19,7 @@
             "open_issues": 216,
             "owner": "apple",
             "repo": "tensorflow_macos",
-            "stars": 3640,
+            "stars": 3641,
             "topics": []
           },
           "first_seen": "2026-08-28T06:57:08.701Z"
@@ -46,7 +46,7 @@
             "open_issues": 216,
             "owner": "apple",
             "repo": "tensorflow_macos",
-            "stars": 3640,
+            "stars": 3641,
             "topics": []
           },
           "first_seen": "2026-08-28T06:57:08.701Z"
@@ -75,7 +75,7 @@
                 "open_issues": 216,
                 "owner": "apple",
                 "repo": "tensorflow_macos",
-                "stars": 3640,
+                "stars": 3641,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:08.701Z"
@@ -117,7 +117,7 @@
                 "open_issues": 1176,
                 "owner": "BVLC",
                 "repo": "caffe",
-                "stars": 34549,
+                "stars": 34546,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -197,7 +197,7 @@
                 "open_issues": 62,
                 "owner": "microsoft",
                 "repo": "sql-spark-connector",
-                "stars": 288,
+                "stars": 287,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:08.701Z"
@@ -218,7 +218,7 @@
                 "open_issues": 521,
                 "owner": "yahoo",
                 "repo": "CMAK",
-                "stars": 11910,
+                "stars": 11909,
                 "topics": [
                   "big-data",
                   "cluster-management",
@@ -261,8 +261,8 @@
                 "id": 3659275,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-25T17:01:08Z",
-                "open_issues": 1851,
+                "last_commit": "2026-12-01T01:40:43Z",
+                "open_issues": 1854,
                 "owner": "numba",
                 "repo": "numba",
                 "stars": 11229,
@@ -290,8 +290,8 @@
                 "id": 152616802,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T09:58:13Z",
-                "open_issues": 788,
+                "last_commit": "2026-12-01T06:08:55Z",
+                "open_issues": 778,
                 "owner": "NVIDIA",
                 "repo": "cuml",
                 "stars": 5330,
@@ -406,7 +406,7 @@
                 "open_issues": 35,
                 "owner": "flairNLP",
                 "repo": "flair",
-                "stars": 14400,
+                "stars": 14399,
                 "topics": [
                   "machine-learning",
                   "named-entity-recognition",
@@ -466,7 +466,7 @@
                 "open_issues": 216,
                 "owner": "apple",
                 "repo": "tensorflow_macos",
-                "stars": 3640,
+                "stars": 3641,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:08.701Z"
@@ -508,7 +508,7 @@
                 "open_issues": 1176,
                 "owner": "BVLC",
                 "repo": "caffe",
-                "stars": 34549,
+                "stars": 34546,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -554,7 +554,7 @@
                 "open_issues": 62,
                 "owner": "microsoft",
                 "repo": "sql-spark-connector",
-                "stars": 288,
+                "stars": 287,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:08.701Z"
@@ -571,8 +571,8 @@
                 "id": 3659275,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-25T17:01:08Z",
-                "open_issues": 1851,
+                "last_commit": "2026-12-01T01:40:43Z",
+                "open_issues": 1854,
                 "owner": "numba",
                 "repo": "numba",
                 "stars": 11229,
@@ -613,8 +613,8 @@
                 "id": 45497910,
                 "language": "Markdown",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-23T08:45:09Z",
-                "open_issues": 100,
+                "last_commit": "2026-12-01T00:43:57Z",
+                "open_issues": 97,
                 "owner": "swiftlang",
                 "repo": "swift-evolution",
                 "stars": 15889,
@@ -634,11 +634,11 @@
                 "id": 44838949,
                 "language": "Swift",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T22:18:32Z",
-                "open_issues": 9706,
+                "last_commit": "2026-12-01T11:51:47Z",
+                "open_issues": 9690,
                 "owner": "swiftlang",
                 "repo": "swift",
-                "stars": 70640,
+                "stars": 70644,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:08.701Z"
@@ -662,11 +662,11 @@
                 "id": 49910095,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-27T14:45:53Z",
-                "open_issues": 91,
+                "last_commit": "2026-11-30T07:12:46Z",
+                "open_issues": 92,
                 "owner": "vapor",
                 "repo": "vapor",
-                "stars": 26231,
+                "stars": 26232,
                 "topics": [
                   "framework",
                   "http",
@@ -735,7 +735,7 @@
                 "open_issues": 141,
                 "owner": "onevcat",
                 "repo": "Kingfisher",
-                "stars": 24417,
+                "stars": 24419,
                 "topics": [
                   "cache",
                   "filters",
@@ -763,10 +763,10 @@
                 "language": "Objective-C",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-27T01:17:57Z",
-                "open_issues": 500,
+                "open_issues": 501,
                 "owner": "realm",
                 "repo": "realm-swift",
-                "stars": 16604,
+                "stars": 16605,
                 "topics": [
                   "database",
                   "ios",
@@ -821,8 +821,8 @@
                 "id": 22458259,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-30T03:53:44Z",
-                "open_issues": 45,
+                "last_commit": "2026-12-01T05:53:12Z",
+                "open_issues": 44,
                 "owner": "Alamofire",
                 "repo": "Alamofire",
                 "stars": 42400,
@@ -921,7 +921,7 @@
                 "open_issues": 12,
                 "owner": "ReactiveCocoa",
                 "repo": "ReactiveCocoa",
-                "stars": 19773,
+                "stars": 19772,
                 "topics": [
                   "reactivecocoa",
                   "reactiveswift",
@@ -956,10 +956,10 @@
                 "language": "Objective-C",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-27T01:17:57Z",
-                "open_issues": 500,
+                "open_issues": 501,
                 "owner": "realm",
                 "repo": "realm-swift",
-                "stars": 16604,
+                "stars": 16605,
                 "topics": [
                   "database",
                   "ios",
@@ -986,11 +986,11 @@
                 "id": 29857799,
                 "language": "OCaml",
                 "license": "MIT",
-                "last_commit": "2026-11-27T18:03:58Z",
-                "open_issues": 195,
+                "last_commit": "2026-12-01T09:45:54Z",
+                "open_issues": 191,
                 "owner": "meta",
                 "repo": "infer",
-                "stars": 15774,
+                "stars": 15777,
                 "topics": [
                   "c",
                   "code-quality",
@@ -1019,7 +1019,7 @@
                 "open_issues": 0,
                 "owner": "Mantle",
                 "repo": "Mantle",
-                "stars": 11233,
+                "stars": 11232,
                 "topics": [
                   "boilerplate",
                   "json",
@@ -1100,7 +1100,7 @@
                 "open_issues": 709,
                 "owner": "Hammerspoon",
                 "repo": "hammerspoon",
-                "stars": 16504,
+                "stars": 16510,
                 "topics": [
                   "automation",
                   "hammerspoon",
@@ -1130,7 +1130,7 @@
                 "open_issues": 3,
                 "owner": "jverkoey",
                 "repo": "nimbus",
-                "stars": 6398,
+                "stars": 6397,
                 "topics": [
                   "cocoapods",
                   "ios",
@@ -1169,7 +1169,7 @@
                 "open_issues": 250,
                 "owner": "isocpp",
                 "repo": "CppCoreGuidelines",
-                "stars": 45507,
+                "stars": 45509,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:08.701Z"
@@ -1193,11 +1193,11 @@
                 "id": 68312233,
                 "language": "CMake",
                 "license": "MIT",
-                "last_commit": "2026-11-27T23:47:11Z",
-                "open_issues": 1076,
+                "last_commit": "2026-12-01T07:57:32Z",
+                "open_issues": 1059,
                 "owner": "microsoft",
                 "repo": "vcpkg",
-                "stars": 27659,
+                "stars": 27664,
                 "topics": [
                   "c",
                   "cmake",
@@ -1309,7 +1309,7 @@
                 "open_issues": 114,
                 "owner": "bytedeco",
                 "repo": "javacpp",
-                "stars": 4707,
+                "stars": 4708,
                 "topics": [
                   "c",
                   "c-plus-plus",
@@ -1338,7 +1338,7 @@
                 "open_issues": 57,
                 "owner": "gabime",
                 "repo": "spdlog",
-                "stars": 29854,
+                "stars": 29866,
                 "topics": [
                   "cpp",
                   "cpp11",
@@ -1378,7 +1378,7 @@
                 "open_issues": 19,
                 "owner": "ForrestKnight",
                 "repo": "open-source-cs-python",
-                "stars": 3958,
+                "stars": 3957,
                 "topics": [
                   "computer-science"
                 ]
@@ -1408,7 +1408,7 @@
                 "open_issues": 501,
                 "owner": "aws",
                 "repo": "chalice",
-                "stars": 11060,
+                "stars": 11061,
                 "topics": [
                   "aws",
                   "aws-apigateway",
@@ -1440,7 +1440,7 @@
                 "open_issues": 372,
                 "owner": "httpie",
                 "repo": "cli",
-                "stars": 38773,
+                "stars": 38781,
                 "topics": [
                   "api",
                   "api-client",
@@ -1478,11 +1478,11 @@
                 "id": 79510167,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T16:23:53Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-01T03:44:07Z",
+                "open_issues": 6,
                 "owner": "pypa",
                 "repo": "pipenv",
-                "stars": 25020,
+                "stars": 25019,
                 "topics": [
                   "packaging",
                   "pip",
@@ -1509,7 +1509,7 @@
                 "open_issues": 233,
                 "owner": "google",
                 "repo": "python-fire",
-                "stars": 28231,
+                "stars": 28232,
                 "topics": [
                   "cli",
                   "python"
@@ -1557,10 +1557,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-20T17:16:24Z",
-                "open_issues": 169,
+                "open_issues": 171,
                 "owner": "sanic-org",
                 "repo": "sanic",
-                "stars": 18636,
+                "stars": 18637,
                 "topics": [
                   "api-server",
                   "asgi",
@@ -1591,7 +1591,7 @@
                 "open_issues": 415,
                 "owner": "microsoft",
                 "repo": "nni",
-                "stars": 14370,
+                "stars": 14371,
                 "topics": [
                   "automated-machine-learning",
                   "automl",
@@ -1630,10 +1630,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-29T04:02:48Z",
-                "open_issues": 196,
+                "open_issues": 197,
                 "owner": "spotify",
                 "repo": "luigi",
-                "stars": 18797,
+                "stars": 18798,
                 "topics": [
                   "hadoop",
                   "luigi",
@@ -1657,10 +1657,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T22:17:19Z",
-                "open_issues": 20,
+                "open_issues": 23,
                 "owner": "locustio",
                 "repo": "locust",
-                "stars": 28316,
+                "stars": 28321,
                 "topics": [
                   "benchmarking",
                   "http",
@@ -1690,10 +1690,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-21T10:00:45Z",
-                "open_issues": 279,
+                "open_issues": 280,
                 "owner": "explosion",
                 "repo": "spaCy",
-                "stars": 34096,
+                "stars": 34105,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -1726,7 +1726,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:17:26.901Z",
+    "last_updated": "2026-12-01T11:53:55.690Z",
     "original_repository_info": {
       "archived": false,
       "description": "Core ML Guide",
